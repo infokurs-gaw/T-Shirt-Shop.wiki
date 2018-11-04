@@ -21,3 +21,5 @@
 `git checkout -b <local branch name>` um einen neuen Branch im lokalen Projekt zu erstellen
 
 `git merge <branch name>` um den spezifizierten Branch in den aktuellen Branch zu mergen. Eventuell müssen Merge Conflicts behoben werden.
+
+[Weiterführend siehe auch hier (Umfangreiches Cheatsheet von GitHub)](https://education.github.com/git-cheat-sheet-education.pdf)
