@@ -1,1 +1,1 @@
-Welcome to the T-Shirt-Shop wiki!
+Bitte wähle eine Seite aus der Seitenleiste rechts.
